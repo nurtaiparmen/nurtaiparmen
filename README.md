@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZmF6MXVmOGRvbndkdnRnZ2ZtbDUxdXhoMmFlZ3p4bXBkZ2ludXNybSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xLeWoMqIKlXI2eVPJF/giphy.gif" width="700">
+  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZmF6MXVmOGRvbndkdnRnZ2ZtbDUxdXhoMmFlZ3p4bXBkZ2ludXNybSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xLeWoMqIKlXI2eVPJF/giphy.gif" width="300">
 </p>
 
 <h1 align="center">Hey, I'm Nurtai 👋</h1>
