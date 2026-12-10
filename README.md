@@ -30,8 +30,6 @@
 ### 📌 Featured Projects
 
 - **Stockly** — AI-powered inventory and pricing assistant.
-- **[Project 2]** — Your project description.
-- **[Project 3]** — Your project description.
 
 ---
 
